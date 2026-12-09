@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 160" role="img" aria-labelledby="title desc">
+  <title id="title">Tarja</title><desc id="desc">Três barras de redação e a palavra tarja</desc>
+  <rect width="520" height="160" rx="30" fill="#171b19"/>
+  <rect x="27" y="27" width="106" height="106" rx="25" fill="#e9ff6a"/>
+  <path d="M48 53h63v12H48zm0 22h63v12H48zm0 22h44v12H48z" fill="#171b19"/>
+  <text x="158" y="104" fill="#f5f8ed" font-family="Arial,sans-serif" font-size="74" font-weight="800" letter-spacing="-4">tarja</text>
+  <circle cx="343" cy="98" r="7" fill="#e9ff6a"/>
+</svg>
